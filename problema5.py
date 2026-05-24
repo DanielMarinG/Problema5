@@ -45,4 +45,4 @@ def main(): # Función principal para ejecutar el programa
 
 
 if __name__ == "__main__": # Punto de entrada del programa
-    main() # Ejecuta la función principal
+    main() # Ejecuta la función principall
